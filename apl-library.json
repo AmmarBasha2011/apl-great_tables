@@ -1,0 +1,20 @@
+{
+  "name": "great_tables",
+  "package": "great-tables",
+  "version": "1.0.0",
+  "title": "مكتبة great_tables — مكتبة great_tables للغة APL للغة APL",
+  "description": "مكتبة great_tables للغة APL. كلمات عربية للغة APL تلف حزمة great_tables.",
+  "entry": "great_tables_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "great-tables"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "great_tables"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-great_tables"
+}
