@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة great_tables للغة APL
 
 مكتبة great_tables للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `great_tables`.
